@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Administrar paquetes - Rumbo Viajes</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="logo">
+      ✈ Rumbo Viajes
+    </a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="menu.html">Paquetes</a></li>
+        <li><a href="promociones.html">Promociones</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="administrar.html" class="activo">Administrar</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="portada" style="background-image: url('https://images.unsplash.com/photo-1679599767221-4e1128c941ee?w=900&q=80&auto=format&fit=crop');">
+      <div class="portada-texto">
+        <h1>Administrar paquetes</h1>
+        <p>Registra, consulta, modifica y elimina los paquetes que aparecen en el sitio.</p>
+      </div>
+    </div>
+
+    <!-- ===== FORMULARIO: registrar / modificar ===== -->
+    <section>
+      <!-- Mensajes de confirmación o error -->
+      <div id="mensaje" class="mensaje oculto" role="alert"></div>
+
+      <h2 id="tituloFormulario">Registrar paquete</h2>
+      <form id="formPaquete" class="form-admin" novalidate>
+        <input type="hidden" id="id">
+
+        <div class="campo">
+          <label for="destino">Destino *</label>
+          <input type="text" id="destino" maxlength="100" placeholder="Ej. Cancún">
+        </div>
+        <div class="campo">
+          <label for="categoria">Categoría *</label>
+          <select id="categoria">
+            <option value="">-- Selecciona --</option>
+            <option value="Playa">Playa</option>
+            <option value="Pueblos mágicos y naturaleza">Pueblos mágicos y naturaleza</option>
+            <option value="Internacional">Internacional</option>
+          </select>
+        </div>
+        <div class="campo campo-ancho">
+          <label for="descripcion">¿Qué incluye? *</label>
+          <input type="text" id="descripcion" maxlength="255" placeholder="Ej. Hotel todo incluido y vuelo redondo.">
+        </div>
+        <div class="campo">
+          <label for="duracion_dias">Duración (días) *</label>
+          <input type="number" id="duracion_dias" min="1" max="60" step="1" placeholder="1 a 60">
+        </div>
+        <div class="campo">
+          <label for="precio">Precio por persona (MXN) *</label>
+          <input type="number" id="precio" min="1" step="0.01" placeholder="Ej. 11900">
+        </div>
+        <div class="campo">
+          <label for="lugares">Lugares disponibles *</label>
+          <input type="number" id="lugares" min="0" step="1" placeholder="0 o más">
+        </div>
+        <div class="campo">
+          <label for="reservados">Lugares reservados</label>
+          <input type="number" id="reservados" min="0" step="1" value="0">
+        </div>
+        <div class="campo campo-ancho">
+          <label for="imagen">URL de la foto (opcional)</label>
+          <input type="url" id="imagen" maxlength="500" placeholder="https://images.unsplash.com/...">
+        </div>
+
+        <div class="botones campo-ancho">
+          <button type="submit" id="btnGuardar" class="boton">Guardar paquete</button>
+          <button type="button" id="btnCancelar" class="boton boton-secundario">Limpiar</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- ===== CONSULTAS ===== -->
+    <section>
+      <h2>Catálogo de paquetes</h2>
+
+      <div class="herramientas">
+        <div class="buscar-id">
+          <label for="buscarId">Buscar por ID</label>
+          <div class="grupo">
+            <input type="number" id="buscarId" min="1" placeholder="ID">
+            <button type="button" id="btnBuscarId" class="boton boton-secundario">Buscar</button>
+          </div>
+        </div>
+        <div class="buscar-texto">
+          <label for="buscarTexto">Buscar por destino o descripción</label>
+          <input type="search" id="buscarTexto" placeholder="Ej. Cancún">
+        </div>
+        <label class="filtro">
+          <input type="checkbox" id="soloDisponibles"> Solo con lugares disponibles
+        </label>
+        <button type="button" id="btnTodos" class="boton boton-secundario">Ver todos</button>
+      </div>
+
+      <div class="resumen">
+        <div><span id="totalPaquetes">0</span> paquetes registrados</div>
+        <div><span id="totalLugares">0</span> lugares disponibles</div>
+      </div>
+
+      <div class="tabla-scroll">
+        <table class="tabla-admin">
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Destino</th>
+              <th>Categoría</th>
+              <th>Incluye</th>
+              <th>Días</th>
+              <th>Precio</th>
+              <th>Lugares</th>
+              <th>Reservados</th>
+              <th>Acciones</th>
+            </tr>
+          </thead>
+          <tbody id="tablaPaquetes"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Rumbo Viajes - Av. Juárez 120, Tula de Allende, Hidalgo</p>
+    <p>Teléfono: 773 123 4567 | Correo: <a href="mailto:hola@rumboviajes.mx">hola@rumboviajes.mx</a></p>
+    <p>&copy; 2026 Rumbo Viajes</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

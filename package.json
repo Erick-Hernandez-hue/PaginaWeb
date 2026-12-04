@@ -1,0 +1,20 @@
+{
+  "name": "rumbo-viajes",
+  "version": "1.0.0",
+  "description": "Rumbo Viajes - sitio web con CRUD de paquetes (Node.js, Express y MySQL)",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js"
+  },
+  "author": "Erick David Hernández Ángeles - 4DSMG-3",
+  "license": "ISC",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "mysql2": "^3.11.5"
+  }
+}

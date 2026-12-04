@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Paquetes - Rumbo Viajes</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="logo">
+      ✈ Rumbo Viajes
+    </a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="menu.html" class="activo">Paquetes</a></li>
+        <li><a href="promociones.html">Promociones</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="administrar.html">Administrar</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="portada" style="background-image: url('https://images.unsplash.com/photo-1634433153947-30099fd27f06?w=900&q=80&auto=format&fit=crop');">
+      <div class="portada-texto">
+        <h1>Paquetes y servicios</h1>
+        <p>Elige el tipo de viaje que más te guste.</p>
+      </div>
+    </div>
+
+    <!-- Los paquetes ahora se cargan desde la base de datos con Fetch API (paquetes.js) -->
+    <div id="catalogo">
+      <section class="centrado">
+        <p id="estadoCatalogo">Cargando paquetes...</p>
+      </section>
+    </div>
+
+    <section>
+      <h2>Otros servicios</h2>
+      <table>
+        <tr>
+          <th>Servicio</th>
+          <th>Precio</th>
+        </tr>
+        <tr>
+          <td>Boletos de avión</td>
+          <td>Según la aerolínea</td>
+        </tr>
+        <tr>
+          <td>Reservación de hotel</td>
+          <td>Según el hotel</td>
+        </tr>
+        <tr>
+          <td>Seguro de viajero</td>
+          <td>Desde $350</td>
+        </tr>
+        <tr>
+          <td>Ayuda con pasaporte y visa</td>
+          <td>$600</td>
+        </tr>
+      </table>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Rumbo Viajes - Av. Juárez 120, Tula de Allende, Hidalgo</p>
+    <p>Teléfono: 773 123 4567 | Correo: <a href="mailto:hola@rumboviajes.mx">hola@rumboviajes.mx</a></p>
+    <p>&copy; 2026 Rumbo Viajes</p>
+  </footer>
+
+  <script src="paquetes.js"></script>
+</body>
+</html>

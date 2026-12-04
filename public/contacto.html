@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto - Rumbo Viajes</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="logo">
+      ✈ Rumbo Viajes
+    </a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="menu.html">Paquetes</a></li>
+        <li><a href="promociones.html">Promociones</a></li>
+        <li><a href="contacto.html" class="activo">Contacto</a></li>
+        <li><a href="administrar.html">Administrar</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="portada" style="background-image: url('https://images.unsplash.com/photo-1569310173768-65d611b7f517?w=900&q=80&auto=format&fit=crop');">
+      <div class="portada-texto">
+        <h1>Contacto</h1>
+        <p>Llena el formulario y te enviamos tu cotización.</p>
+      </div>
+    </div>
+
+    <section>
+      <div class="contacto">
+
+        <form action="#" method="post">
+          <h2>Pide tu cotización</h2>
+
+          <label for="nombre">Nombre completo *</label>
+          <input type="text" id="nombre" name="nombre" placeholder="Ej. María López" required>
+
+          <label for="correo">Correo electrónico *</label>
+          <input type="email" id="correo" name="correo" placeholder="tucorreo@ejemplo.com" required>
+
+          <label for="telefono">Teléfono *</label>
+          <input type="tel" id="telefono" name="telefono" placeholder="10 dígitos" required>
+
+          <label for="destino">Tipo de viaje *</label>
+          <select id="destino" name="destino" required>
+            <option value="">Selecciona una opción</option>
+            <option>Playa</option>
+            <option>Pueblos mágicos</option>
+            <option>Internacional</option>
+          </select>
+
+          <label for="personas">Número de personas</label>
+          <input type="number" id="personas" name="personas" min="1" value="2">
+
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" rows="4" placeholder="Cuéntanos a dónde quieres ir"></textarea>
+
+          <button type="submit" class="boton">Enviar</button>
+        </form>
+
+        <div class="datos">
+          <h2>Datos de contacto</h2>
+          <p><strong>Teléfono:</strong><br>773 123 4567</p>
+          <p><strong>WhatsApp:</strong><br>773 123 4567</p>
+          <p><strong>Correo:</strong><br>hola@rumboviajes.mx</p>
+          <p><strong>Dirección:</strong><br>Av. Juárez 120, Centro, Tula de Allende, Hidalgo</p>
+          <p><strong>Horario:</strong><br>Lunes a viernes de 9:00 a 19:00<br>Sábado de 10:00 a 15:00</p>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Rumbo Viajes - Av. Juárez 120, Tula de Allende, Hidalgo</p>
+    <p>Teléfono: 773 123 4567 | Correo: <a href="mailto:hola@rumboviajes.mx">hola@rumboviajes.mx</a></p>
+    <p>&copy; 2026 Rumbo Viajes</p>
+  </footer>
+
+</body>
+</html>
